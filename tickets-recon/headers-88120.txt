@@ -1,0 +1,15 @@
+HTTP/2 404 
+date: Sat, 05 Dec 2026 16:02:10 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), geolocation=()
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=go26YaSAUOrP2wKzp0%2BbvN1kh%2BCipcZnDxGDHuY%2FMLCwqWRrFVqe8VU8g7sAApLnPyJAgKk0B87o6r38SXM3h%2FOWpnlLvDE3cCxaIlz%2FzEdLhmHRaDe602MfEDbxl5tgB7nwvt%2FST3xhnLM8WaQsTKMYbDaq0vWkrE7gtW1V2kDKqF%2FOsxd4JMm96syUnJrEaWYowiQ%3D"}]}
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+cf-ray: a654460979cd253d-JNB
+alt-svc: h3=":443"; ma=86400
+

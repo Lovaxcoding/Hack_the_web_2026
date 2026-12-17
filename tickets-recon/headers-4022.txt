@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Sat, 05 Dec 2026 15:30:13 GMT
+content-type: application/pdf
+content-length: 1414
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-disposition: inline; filename="ticket-4022.pdf"
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), geolocation=()
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RHgqElsLx%2FzptOkaGvIqAAAmW9CqJw4zc5pO5wJv1moPbJIn0t0TG0FhoS27OZ%2F4ZJOGMksFQJu5hXP1TTgkclm1EwWVSURGKCY4N9f5w4BtbjlRfDhketqq4dF6l%2FErFG7uRy6JvxmP5viIM6aHyNaU%2B4WqAAF7je1mXm3Tu3CZw0AlyepbYYOvv1vo%2B5QHj1GEAZc%3D"}]}
+cf-ray: a65417402d87b3fd-TNR
+alt-svc: h3=":443"; ma=86400
+

